@@ -1,7 +1,8 @@
 import os
 
-LINE = "Introducing the Solar-Powered Flashlight: it only works in direct sunlight, charges for six hours, and dies the second you actually need it."
-
 os.makedirs("/output", exist_ok=True)
+
+entry = "Meet the SitSaver: a chair that stands up every time you sit down, so you stay active, alert, and permanently out $499 — a chair that hates sitting, now seeking $2 million."
+
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+    f.write(entry)
